@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Данные — логи, личный профиль, датасеты
+data/*.log
+data/*.csv
+data/profile.json
+
+# ML-артефакты (модели *.joblib и *.task — в LFS, не игнорируются)
+*.pkl
+
+# Логи
+*.log
+
+# Сборка
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Проверка типов
+.mypy_cache/
+.dmypy.json
+
+.claude

@@ -1,0 +1,18 @@
+"""Токены цветовой схемы (светлая тема) — единый источник для всех UI-виджетов."""
+from __future__ import annotations
+
+BG          = "#FFFFFF"
+BG_SOFT     = "#F7F8FA"
+BORDER      = "#E4E7EC"
+BORDER_SOFT = "#EEF0F3"
+TEXT        = "#1B2230"
+TEXT_DIM    = "#5A6478"
+TEXT_MUTE   = "#8A93A6"
+ACCENT      = "#5B7DB1"
+ACCENT_SOFT = "#EAF1F9"
+GREEN       = "#4A9F6D"
+GREEN_SOFT  = "#E8F4ED"
+AMBER       = "#C98A2B"
+AMBER_SOFT  = "#FBF1DD"
+ORANGE      = "#C96A3F"
+ORANGE_SOFT = "#FBE7DC"
